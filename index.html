@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ई-पेपर – पहिले पान</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;800&family=Noto+Sans+Devanagari:wght@400;600&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="toolbar no-print">
+  <button onclick="window.print()">प्रिंट / PDF</button>
+  <span>बातम्या बदलण्यासाठी <code>data.js</code> उघडा</span>
+</div>
+
+<main class="page" id="page">
+  <header class="masthead">
+    <div class="mast-top"><span id="edition"></span><span id="date"></span><span id="price"></span></div>
+    <h1 id="paper-name"></h1>
+    <div class="mast-tag" id="tagline"></div>
+  </header>
+
+  <section class="top">
+    <article class="lead" id="lead"></article>
+    <aside class="side" id="side"></aside>
+  </section>
+
+  <section class="columns" id="main"></section>
+
+  <footer class="briefs">
+    <h3>थोडक्यात</h3>
+    <div id="briefs"></div>
+  </footer>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
