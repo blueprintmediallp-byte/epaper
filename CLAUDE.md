@@ -44,8 +44,18 @@ Claude: don't assume these. If a field below is blank, ask me before making crea
 
 ## Tools
 
-- Tools available in the container: Node, Python, and Chromium/Playwright. Check for `ffmpeg` before relying on it, and install it if missing.
-- ElevenLabs tools are connected for voiceover/speech generation, transcription, and image/video generation. They spend credits, so confirm before long or repeated generations.
+| Tool | Use | How |
+|---|---|---|
+| FFmpeg / ffprobe | cutting, converting, audio, burning subtitles | `ffmpeg`, `ffprobe` |
+| yt-dlp | download source video/audio | `yt-dlp <url>` (needs `~/.local/bin` on PATH) |
+| Whisper | transcripts and captions (SRT/VTT/JSON) | `whisper file.mp4 --model small --output_format srt` |
+| Remotion | React-based motion graphics and captions | `projects/remotion-starter` (`npm run dev`, `npx remotion render`) |
+| Hyperframes | HTML-to-video compositions | `projects/hyperframes-starter` (`hyperframes preview`, `hyperframes render`) |
+| Openverse | free music and SFX search/download | `python3 skills/openverse-audio/openverse_audio.py --help` |
+
+- In the cloud container, Remotion uses the pre-installed Chromium (set in `remotion.config.ts`); outbound network is limited, so downloads from non-allowed hosts fail with a proxy 403.
+- Whisper downloads its model on first run (`openaipublic.azureedge.net`). Use `--model_dir` to point at a local copy if that host is blocked.
+- ElevenLabs tools are connected for voiceover, transcription and image/video generation. They spend credits, so confirm before long or repeated generations.
 
 ## Rules
 

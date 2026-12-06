@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "historyId": "e60a7eea-18e6-4499-9772-79289a9248a3",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "/root/.cache/hyperframes/history/e60a7eea-18e6-4499-9772-79289a9248a3/blobs/97/97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "CLAUDE.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "/root/.cache/hyperframes/history/e60a7eea-18e6-4499-9772-79289a9248a3/blobs/97/97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "/root/.cache/hyperframes/history/e60a7eea-18e6-4499-9772-79289a9248a3/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15",
+      "content": "/root/.cache/hyperframes/history/e60a7eea-18e6-4499-9772-79289a9248a3/blobs/bb/bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15"
+    },
+    "meta.json": {
+      "hash": "5b70267c6be5c995e72c80a6b0e54d270386fbe16d9a76216227305f3f8a71ba",
+      "content": "/root/.cache/hyperframes/history/e60a7eea-18e6-4499-9772-79289a9248a3/blobs/5b/5b70267c6be5c995e72c80a6b0e54d270386fbe16d9a76216227305f3f8a71ba"
+    },
+    "package.json": {
+      "hash": "bfee49a09bbd34249c5a7f0aee507ba34e5174e54c143a59a4c8fec88e516d3d",
+      "content": "/root/.cache/hyperframes/history/e60a7eea-18e6-4499-9772-79289a9248a3/blobs/bf/bfee49a09bbd34249c5a7f0aee507ba34e5174e54c143a59a4c8fec88e516d3d"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "8f113eef-e664-4809-9fa4-5923cfa562bc",
+      "completedAt": 1796572283417,
+      "output": "/tmp/hf-test.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
